@@ -2,8 +2,7 @@
 
 Script em Python feito para brincadeira, pensado para funcionar como "trap" em um botão ou opção de menu e dar susto em alguém. 
 
-Para isso, sorteia uma imagem e um áudio da pasta, exibe a imagem em tela cheia e toca o som no volume máximo. Fecha após o tempo definido (`3.0` segundos por padrão, ou `0` até apertar tecla) ou ao pressionar `Esc`, `Enter` ou `Espaço`.
-
+Para isso, sorteia uma imagem e um áudio da pasta, exibe a imagem em tela cheia e toca o som no volume máximo.
 ## Requisitos e pastas
 
 * **Dependência:** `pygame`
