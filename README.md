@@ -1,10 +1,8 @@
 # pyjumpscare
 
-Script em Python feito para brincadeira, com possibilidade de uso em um botão ou opção de menu como uma forma de "trap" para dar susto em alguém.
+Script em Python feito para brincadeira, pensado para funcionar como "trap" em um botão ou opção de menu e dar susto em alguém. 
 
-## Visão geral
-
-Sorteia uma imagem e um áudio da pasta do script para exibir a imagem em tela cheia enquanto toca o som no volume máximo. Fecha após a duração configurada (`3.0` segundos por padrão, ou `0` para aguardar tecla) ou ao pressionar `Esc`, `Enter` ou `Espaço`.
+Para isso, sorteia uma imagem e um áudio da pasta, exibe a imagem em tela cheia e toca o som no volume máximo. Fecha após o tempo definido (`3.0` segundos por padrão, ou `0` até apertar tecla) ou ao pressionar `Esc`, `Enter` ou `Espaço`.
 
 ## Requisitos e pastas
 
